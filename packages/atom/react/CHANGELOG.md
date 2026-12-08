@@ -1,5 +1,12 @@
 # @effect/atom-react
 
+## 4.3.0
+
+### Patch Changes
+
+- Updated dependencies [[`790127d`](https://github.com/Effect-TS/effect/commit/790127d9605cc9ab8e4168c189e5a00902763ad2), [`c9289cd`](https://github.com/Effect-TS/effect/commit/c9289cdf401700d9e7fa9118c7a85afb1cede288), [`73a82bd`](https://github.com/Effect-TS/effect/commit/73a82bd7390b42e0be84e52f4995db25c2192b54), [`87f3a8f`](https://github.com/Effect-TS/effect/commit/87f3a8f72dc5a662a4cf6eb9849b4e6adf2f3871), [`5f67e3f`](https://github.com/Effect-TS/effect/commit/5f67e3fc02de3ff52cc1542a216a6200ebc819b0), [`ebc948b`](https://github.com/Effect-TS/effect/commit/ebc948b9b1d6ed42dc5558ce109a5a0c347e63a3), [`07f1307`](https://github.com/Effect-TS/effect/commit/07f1307f53d3586518ab5bab54587c712149697f), [`e7585d8`](https://github.com/Effect-TS/effect/commit/e7585d87a3d699969f5700040394dc698fd21fb7), [`13d641d`](https://github.com/Effect-TS/effect/commit/13d641d4a6d9199bc4427124313b4501295b1052), [`382d0c7`](https://github.com/Effect-TS/effect/commit/382d0c7c06850e5a90942599561408dd8c38e76d), [`0d150c5`](https://github.com/Effect-TS/effect/commit/0d150c5ee15e09f2d50803ca92ae50047752a48f), [`fc8c544`](https://github.com/Effect-TS/effect/commit/fc8c54436e6cc7ceb7dfa7ff44de81100c2953c5), [`e9c5f23`](https://github.com/Effect-TS/effect/commit/e9c5f23545b6f5e583fd238e789525a6d5659ed3), [`c43bb6d`](https://github.com/Effect-TS/effect/commit/c43bb6d6c7406c3e0ea8bd0f178718aca5d4a832), [`5f904f6`](https://github.com/Effect-TS/effect/commit/5f904f6c278eaea14020c2b302f751a01f59c881), [`4b5820b`](https://github.com/Effect-TS/effect/commit/4b5820b0734d067e861e6b64d889211b0ea0a188), [`7a09065`](https://github.com/Effect-TS/effect/commit/7a090651bf8731243fbfbb985ba7666cce4f573b)]:
+  - effect@4.3.0
+
 ## 4.2.1
 
 ### Thanks to these issue reporters
